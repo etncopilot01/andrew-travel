@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Japan Tohoku & Tokyo Friends Road Trip (Dec 25, 2026 – Jan 5, 2027)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans TC', sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      scroll-behavior: smooth;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white; }
+      .day-card { break-inside: avoid; box-shadow: none !important; border: 1px solid #cbd5e1 !important; margin-bottom: 1.5rem; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-600 selection:text-white">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-slate-900 text-white px-5 py-3.5 rounded-xl shadow-2xl border border-slate-700 flex items-center gap-3">
+      <span class="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-400">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </span>
+      <div>
+        <p id="toast-title" class="text-sm font-bold text-white">Copied for GPS!</p>
+        <p id="toast-sub" class="text-xs text-slate-300 mono"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Header -->
+  <header class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-11">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-indigo-200 text-xs font-semibold tracking-wide uppercase mb-3">
+            <span>❄️ Winter Road Trip 2026–2027</span>
+            <span>•</span>
+            <span>8 Adults + 1 Kid (9 Pax)</span>
+            <span>•</span>
+            <span>Studless Snow Tires Ready</span>
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+            日本關東・東北老友冬日自駕之旅
+          </h1>
+          <p class="mt-2 text-slate-300 text-sm sm:text-base max-w-2xl">
+            2026年12月25日 – 2027年1月5日 ｜ 新宿・那須高原・仙台・銀山溫泉・藏王狐狸村 & 樹冰・河口湖／湯澤
+          </p>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="flex flex-wrap items-center gap-3 no-print">
+          <button onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-sm font-semibold transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            Print / Save PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Car Navi Guide Banner -->
+      <div class="mt-6 bg-slate-800/80 border border-amber-400/30 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-3">
+          <div class="p-2 rounded-xl bg-amber-500/20 text-amber-300 shrink-0 mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          </div>
+          <div>
+            <h2 class="text-sm font-bold text-amber-300">🚗 日本租車 GPS (Car Navi) 快速設定提示</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-0.5 leading-relaxed">
+              日本車載導航（Car Navi）輸入電話號碼搜尋時，需使用<strong>日本國內「0」開頭號碼</strong>（無須輸入 +81）。每張行程卡已同時列出<strong>原始國際電話</strong>與<strong>一鍵複製 Car Navi 國內號碼</strong>，以及 <strong>Google Maps 直達按鈕</strong>。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation & Filter Bar -->
+  <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 space-y-2.5">
+      <!-- Day Jump Pills -->
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" id="day-pills">
+        <a href="#day-2" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-700 whitespace-nowrap transition">Day 2 (12/25)</a>
+        <a href="#day-3" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-50 border border-indigo-200 hover:bg-indigo-600 hover:text-white text-indigo-700 whitespace-nowrap transition">🚗 Day 3 (12/26)</a>
+        <a href="#day-4" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-50 border border-indigo-200 hover:bg-indigo-600 hover:text-white text-indigo-700 whitespace-nowrap transition">🚗 Day 4 (12/27)</a>
+        <a href="#day-5" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-50 border border-indigo-200 hover:bg-indigo-600 hover:text-white text-indigo-700 whitespace-nowrap transition">🚗 Day 5 (12/28)</a>
+        <a href="#day-6" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-50 border border-indigo-200 hover:bg-indigo-600 hover:text-white text-indigo-700 whitespace-nowrap transition">🚗 Day 6 (12/29)</a>
+        <a href="#day-7" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-50 border border-indigo-200 hover:bg-indigo-600 hover:text-white text-indigo-700 whitespace-nowrap transition">🚗 Day 7 (12/30)</a>
+        <a href="#day-8" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-rose-50 border border-rose-200 hover:bg-rose-600 hover:text-white text-rose-700 whitespace-nowrap transition">🎆 Day 8 (12/31)</a>
+        <a href="#day-9" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-50 border border-amber-200 hover:bg-amber-600 hover:text-white text-amber-800 whitespace-nowrap transition">🎍 Day 9 (1/1)</a>
+        <a href="#day-10" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-700 whitespace-nowrap transition">Day 10–11</a>
+        <a href="#day-12" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-700 whitespace-nowrap transition">Day 12 (1/4)</a>
+        <a href="#day-13" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-700 whitespace-nowrap transition">1/5 -> HK</a>
+      </div>
+
+      <!-- Filter Tabs & Search -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1 border-t border-slate-100">
+        <div class="flex flex-wrap items-center gap-1.5" id="filter-buttons">
+          <button data-filter="all" class="filter-btn active px-3 py-1 rounded-full text-xs font-semibold bg-slate-900 text-white transition">All Days (全部行程)</button>
+          <button data-filter="roadtrip" class="filter-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🚗 Road Trip & SA Stops</button>
+          <button data-filter="accommodation" class="filter-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🏨 Accommodations</button>
+          <button data-filter="actions" class="filter-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">⚠️ Pending Actions & Bookings</button>
+        </div>
+        <div class="relative">
+          <input type="text" id="search-input" placeholder="Search place, phone, booking ID..." class="w-full sm:w-64 pl-8 pr-3 py-1.5 text-xs rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500" />
+          <svg class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-8" id="itinerary-container">
+
+    <!-- Quick Summary Overview Strip -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-semibold text-slate-500 uppercase">Dec 25 (1 Night)</p>
+        <p class="text-base font-bold text-slate-900 mt-1">新宿 Shinjuku</p>
+        <p class="text-xs text-slate-600 mt-0.5">光影比卡超 / 聖誕 Buffet</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-semibold text-indigo-600 uppercase">Dec 26 (1 Night)</p>
+        <p class="text-base font-bold text-slate-900 mt-1">那須高原 Nasu</p>
+        <p class="text-xs text-slate-600 mt-0.5">グランピング B&V 那須高原</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-semibold text-indigo-600 uppercase">Dec 27 – 30 (3 Nights)</p>
+        <p class="text-base font-bold text-slate-900 mt-1">仙台 Sendai</p>
+        <p class="text-xs text-slate-600 mt-0.5">古民家 アゼミチタベネル</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-semibold text-rose-600 uppercase">Dec 30 – Jan 1 (2 Nights)</p>
+        <p class="text-base font-bold text-slate-900 mt-1">那須別墅 NYE</p>
+        <p class="text-xs text-slate-600 mt-0.5">那須 B&B / Lilla NASU</p>
+      </div>
+    </section>
+
+    <!-- DAY 2: Dec 25 -->
+    <article id="day-2" data-tags="actions" class="day-card bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="bg-slate-800 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-rose-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 2</span>
+          <div>
+            <h2 class="text-lg font-bold">2026年12月25日 (星期五 • 聖誕節) — 光影比卡超 / 聖誕 Buffet</h2>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-slate-700 text-slate-200 text-xs font-semibold">
+          🏨 住宿：新宿
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Details -->
+        <div class="lg:col-span-7 space-y-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Christmas Day Highlight</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">光影比卡超 / 聖誕晚餐 Buffet (已訂座)</h3>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 bg-rose-50/70 border border-rose-200 rounded-xl p-3.5 text-sm">
+            <div>
+              <p class="text-xs text-slate-500">日期與時間</p>
+              <p class="font-bold text-slate-900">25 DEC 2026 • 19:30</p>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500">訂座人數</p>
+              <p class="font-bold text-slate-900">9 位 (8大1小)</p>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500">留座姓名 (報姓氏入座)</p>
+              <p class="font-bold text-rose-700">Lai <span class="text-xs font-normal text-slate-500">(85292884598)</span></p>
+            </div>
+          </div>
+
+          <div class="bg-amber-50 border-l-4 border-amber-500 p-3.5 rounded-r-xl text-xs text-amber-900 space-y-1">
+            <p class="font-bold">⚠️ 餐廳重要備註：</p>
+            <p>• 請當天<strong>準時 19:30 到達</strong>，逾時有機會被取消訂座（餐廳只接受留姓氏，到店報 <strong>Lai</strong> 即可入座）。</p>
+            <p>• 若需取消訂座，請務必<strong>提前 3 天前</strong>聯絡私人助理；3 天內取消可能收取全額 100% 食材費用。</p>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Restaurant GPS & Address
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">餐廳地址</p>
+            <p class="text-sm font-bold text-slate-900 mt-0.5">東京都新宿区新宿5-17-13 オリエンタルウェーブビル 3F</p>
+            <button onclick="copyText('東京都新宿区新宿5-17-13 オリエンタルウェーブビル 3F', 'Address Copied')" class="mt-2 inline-flex items-center gap-1 text-xs font-bold text-indigo-600 hover:text-indigo-800">
+              📋 Copy Japanese Address
+            </button>
+          </div>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">餐廳電話 (Car Navi / 國際)</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">03-6233-8878</p>
+                <p class="mono text-xs text-slate-500">+81-3-6233-8878</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('0362338878', 'Car Navi Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+81362338878" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.app.goo.gl/BLHYFccQEZg6Pu9U6" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+            Open Restaurant in Google Maps
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 3: Dec 26 -->
+    <article id="day-3" data-tags="roadtrip accommodation" class="day-card bg-white rounded-2xl shadow-sm border-2 border-indigo-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-indigo-900 to-slate-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-indigo-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 3 • ROAD TRIP START</span>
+          <div>
+            <h2 class="text-lg font-bold">2026年12月26日 (星期六) — 新宿出發・那須奢華溫泉露營與 BBQ</h2>
+            <p class="text-xs text-indigo-200">車程估算：約 2 小時 45 分至 3 小時 30 分（經首都高接 E4 東北自動車道北上）</p>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-semibold">
+          ✅ Payment Settled
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Timeline & Details -->
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Accommodation 住宿</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">グランピング B&V 那須高原 (Nasu V&B Glamping)</h3>
+            <p class="text-sm text-slate-600 mt-1">半球型圓頂溫泉帳篷、私人桑拿與戶外篝火豪華 BBQ 燒烤派對</p>
+
+            <div class="flex flex-wrap gap-2 mt-3">
+              <button onclick="copyText('14570', 'Reservation #14570 Copied')" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-800">
+                Res #1: <strong class="mono">14570</strong> <span class="text-slate-500">(26 Jul 2026)</span>
+              </button>
+              <button onclick="copyText('14569', 'Reservation #14569 Copied')" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-800">
+                Res #2: <strong class="mono">14569</strong> <span class="text-slate-500">(26 Jul 2026)</span>
+              </button>
+              <a href="https://www.glamping-nasu.com/qa/" target="_blank" rel="noopener" class="px-3 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold">
+                🌐 Official Q&A
+              </a>
+            </div>
+          </div>
+
+          <!-- Timeline -->
+          <div class="border-l-2 border-indigo-200 pl-4 space-y-3">
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+              <p class="text-xs font-bold text-indigo-600">11:00 — 新宿站 (Shinjuku Station)</p>
+              <p class="text-sm text-slate-800">集合出發 / 辦妥租車（確認雪胎 Studless Tires）後經首都高接 E4 東北道北上。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-indigo-400"></span>
+              <p class="text-xs font-bold text-indigo-600">12:30 – 13:15 — 途中 SA/PA 午餐休整（停留約 30–45 分鐘）</p>
+              <p class="text-sm text-slate-800">可於<strong>羽生 PA（江戶主題美食街）</strong>或<strong>佐野服務區</strong>休息用餐。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-indigo-400"></span>
+              <p class="text-xs font-bold text-indigo-600">15:00 左右 — 那須 3D 錯視藝術館 (Nasu Trick Art Museum) / 自由活動</p>
+              <p class="text-sm text-slate-800">若提早抵達那須高原，可安排約 1 小時趣味拍照體驗。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+              <p class="text-xs font-bold text-emerald-700">16:00 – 16:15 — 入住 グランピング B&V 那須高原</p>
+              <p class="text-sm text-slate-800">享受天然溫泉、圓頂帳篷與晚上專屬豪華露天 BBQ 燒烤派對。</p>
+            </div>
+          </div>
+
+          <!-- Highway SA/PA Stops -->
+          <div class="bg-amber-50/80 border border-amber-200 rounded-xl p-4 space-y-2.5">
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-amber-900">🛣️ 沿途高速公路休息站 (Road Trip SA/PA)</h4>
+            <div class="space-y-2 text-xs">
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <p class="font-bold text-slate-900">1. Hasuda Service Area (蓮田SA・上行/北上)</p>
+                  <p class="text-slate-600">埼玉縣境內（距新宿約 38km、車程約 45 分鐘），駛出東京市區車流後第 1 個快閃休息點。</p>
+                </div>
+                <a href="https://maps.app.goo.gl/VtjT5HHSL7PYyR8w8" target="_blank" rel="noopener" class="shrink-0 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center">Maps</a>
+              </div>
+
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <p class="font-bold text-slate-900">2. 羽生 PA (Hanyu PA)</p>
+                  <p class="text-slate-600">江戶主題特色美食街（鬼平江戶處），適合中途休整約 30–45 分鐘。</p>
+                </div>
+                <a href="https://maps.app.goo.gl/rsPntbVTodCmdxtG6" target="_blank" rel="noopener" class="shrink-0 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center">Maps</a>
+              </div>
+
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <p class="font-bold text-slate-900">3. 佐野服務區 (Sano Service Area)</p>
+                  <p class="text-slate-600">距新宿約 75km（車程約 1 小時 15 分鐘），此路線上設施最齊全、最推薦停靠的大型休息站。</p>
+                </div>
+                <a href="https://maps.app.goo.gl/jkH7mEwUgTc6SG45A" target="_blank" rel="noopener" class="shrink-0 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center">Maps</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backup Airbnb -->
+          <div class="bg-slate-100 rounded-xl p-3 text-xs flex flex-wrap items-center justify-between gap-2">
+            <span class="text-slate-600">🛡️ <strong>Backup Booked Airbnb:</strong> Ref 14570</span>
+            <a href="https://www.airbnb.com/l/3ooYSgwZ" target="_blank" rel="noopener" class="font-bold text-indigo-600 hover:underline">View Airbnb Link →</a>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 h-fit">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Destination GPS (Nasu Glamping)
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">グランピング B&V 那須高原 Phone</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">0287-74-2181</p>
+                <p class="mono text-xs text-slate-500">+81 287-74-2181 (Sheet: 81287742181)</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('0287742181', 'Car Navi Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+81287742181" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.app.goo.gl/mnirNPQHJBiV8ExA8" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+            Open Nasu V&B Glamping in Maps
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 4: Dec 27 -->
+    <article id="day-4" data-tags="roadtrip accommodation actions" class="day-card bg-white rounded-2xl shadow-sm border-2 border-indigo-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-indigo-900 to-slate-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-indigo-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 4 • ROAD TRIP</span>
+          <div>
+            <h2 class="text-lg font-bold">2026年12月27日 (星期日) — 那須野生動物園・北上仙台古民家包棟</h2>
+            <p class="text-xs text-indigo-200">車程估算：約 2 小時 45 分至 3 小時 30 分（經 E4 東北自動車道北上宮城縣仙台市）</p>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold">
+          ⚠️ Photo upload pending (5 guests)
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Details -->
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Accommodation (Dec 27–30 • 3 Nights)</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">仙台 airBnB — 薪ストーブの古民家一軒宿アゼミチタベネル</h3>
+            <p class="text-sm text-slate-600 mt-1">田園風光中獨棟古民家（配備柴火暖爐、戶外私家桑拿）</p>
+
+            <div class="flex flex-wrap gap-2 mt-3">
+              <button onclick="copyText('1721861134', 'Booking ID Copied')" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-800">
+                Booking ID: <strong class="mono">1721861134</strong> (Lai)
+              </button>
+              <a href="https://www.airbnb.co.uk/rooms/1394568335570712937?unique_share_id=23b6dfa2-3553-491d-ab40-34a159d0c7a2&viralityEntryPoint=1&s=76" target="_blank" rel="noopener" class="px-3 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-bold">
+                🏠 Airbnb Listing
+              </a>
+              <a href="https://www.chillnn.com/ja/19add5ef85435e/info" target="_blank" rel="noopener" class="px-3 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold">
+                📋 Check-in Info
+              </a>
+            </div>
+          </div>
+
+          <!-- Timeline -->
+          <div class="border-l-2 border-indigo-200 pl-4 space-y-3">
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+              <p class="text-xs font-bold text-indigo-600">10:00 — 退房前往那須野生動物園 (Nasu Safari Park)</p>
+              <p class="text-sm text-slate-800">車程約 8–15 分鐘，園內安排約 1.5 小時。<strong>建議搭乘園方 Lion Bus</strong>（全團可一起餵食長頸鹿與斑馬，亦可避免租車車身被動物刮碰）。<a href="https://www.nasusafari.com/" target="_blank" rel="noopener" class="text-indigo-600 font-semibold underline">官網</a></p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-indigo-400"></span>
+              <p class="text-xs font-bold text-indigo-600">11:45 – 12:00 — 離開動物園，走 E4 東北道北上仙台</p>
+              <p class="text-sm text-slate-800">車程約 2.5 – 3 小時，沿途可於國見 SA 或菅生 PA 午餐休整。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+              <p class="text-xs font-bold text-emerald-700">14:15 – 16:00 — 入住仙台古民家 アゼミチタベネル</p>
+              <p class="text-sm text-slate-800">體驗戶外私家桑拿與柴火暖爐。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+              <p class="text-xs font-bold text-rose-600">17:30 — 晚餐：伊達牛舌本舗 本店</p>
+              <p class="text-sm text-slate-800">聚餐品嚐仙台正宗炭烤厚切牛舌與特色料理。</p>
+            </div>
+          </div>
+
+          <!-- Highway SA/PA Stops -->
+          <div class="bg-amber-50/80 border border-amber-200 rounded-xl p-4 space-y-2.5">
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-amber-900">🛣️ 沿途高速公路休息站 (Road Trip SA/PA)</h4>
+            <div class="space-y-2 text-xs">
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <p class="font-bold text-slate-900">1. 那須高原 SA (下行 / Nasu Kogen SA Downbound)</p>
+                  <p class="text-slate-600">那須 IC 以北約 10 分鐘車程，適合買早餐或咖啡作出發前補給。</p>
+                </div>
+                <a href="https://maps.app.goo.gl/hWj4pkyf49txMf4m6" target="_blank" rel="noopener" class="shrink-0 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center">Maps</a>
+              </div>
+
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <p class="font-bold text-slate-900">2. 國見 SA (Kunimi Service Area Northbound)</p>
+                  <p class="text-slate-600">位於福島縣最北端，進入宮城縣前最後一個大型服務區（距仙台市中心約 45 分鐘車程）。</p>
+                </div>
+                <a href="https://maps.app.goo.gl/4ZDZeuEnT38fMS1D7" target="_blank" rel="noopener" class="shrink-0 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center">Maps</a>
+              </div>
+
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200/70">
+                <p class="font-bold text-slate-900">3. 菅生停車區 (下行 / Sugo PA Downbound)</p>
+                <p class="text-slate-600">位於宮城縣村田町，仙台市區前最後一個交流道（仙台南 IC）之前，距市中心僅約 25 分鐘車程，設施規模媲美大型 SA。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 h-fit">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Destination GPS (Sendai Kominka)
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">古民家地址 (Postal & Address)</p>
+            <p class="text-sm font-bold text-slate-900 mt-0.5">〒989-3212 宮城県仙台市青葉区芋沢原田浦２−２ アゼミチタベネル</p>
+            <button onclick="copyText('芋沢原田浦２−２ アゼミチタベネル, Sendai, Japan 989-3212', 'Address Copied')" class="mt-2 inline-flex items-center gap-1 text-xs font-bold text-indigo-600 hover:text-indigo-800">
+              📋 Copy Address
+            </button>
+          </div>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">Host / Property Phone</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">090-8463-5187</p>
+                <p class="mono text-xs text-slate-500">+81 90-8463-5187</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('09084635187', 'Car Navi Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+819084635187" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <a href="https://maps.app.goo.gl/QMxbBdJgVd7kL2S59" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+              Open Sendai Airbnb in Maps
+            </a>
+            <a href="https://www.google.com/maps/?q=38.295745849609375,140.7675018310547" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 text-xs font-bold transition">
+              🎯 Open Exact GPS Coordinates Pin
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 5: Dec 28 -->
+    <article id="day-5" data-tags="roadtrip" class="day-card bg-white rounded-2xl shadow-sm border-2 border-indigo-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-indigo-900 to-slate-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-indigo-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 5 • ROAD TRIP</span>
+          <div>
+            <h2 class="text-lg font-bold">2026年12月28日 (星期一) — 銀山溫泉 (大正ろまん館 17:20 接駁) & Costco 採買</h2>
+            <p class="text-xs text-indigo-200">🏨 住宿：繼續入住仙台古民家 (アゼミチタベネル)</p>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-semibold">
+          🎟️ 大正ろまん館 17:20 28/12 Tix Ready
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Details -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-4">
+            <h3 class="text-base font-extrabold text-indigo-950">✨ 銀山溫泉冬日夜景預約重點 (大正ろまん館)</h3>
+            <p class="text-sm text-indigo-900 mt-1">
+              • <strong>已購票時段：2026年12月28日 17:20（Tix Ready）</strong><br>
+              • 冬季（12/19 至翌年 3/7）銀山溫泉實施私家車管制，需先導航至<strong>「大正ろまん館」</strong>泊車，再轉乘接駁巴士進入溫泉街（車程約 10 分鐘 + 步行 10 分鐘）。
+            </p>
+            <div class="flex flex-wrap gap-2 mt-2.5 text-xs">
+              <a href="https://ginzan-artmuseum.com/shuttle/" target="_blank" rel="noopener" class="px-2.5 py-1 rounded bg-white text-indigo-700 font-bold border border-indigo-200">🚌 官方接駁資訊</a>
+              <a href="https://www.izunohana.com/lunch.html" target="_blank" rel="noopener" class="px-2.5 py-1 rounded bg-white text-indigo-700 font-bold border border-indigo-200">🍜 伊豆の華</a>
+              <a href="https://www.ginzanonsen.jp/yado/takimikan.html" target="_blank" rel="noopener" class="px-2.5 py-1 rounded bg-white text-indigo-700 font-bold border border-indigo-200">🍱 瀧見亭</a>
+            </div>
+          </div>
+
+          <div class="space-y-2.5">
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">當日景點與活動清單</h4>
+            <ul class="space-y-2 text-sm text-slate-800">
+              <li class="flex items-start gap-2.5 bg-slate-50 p-3 rounded-xl border border-slate-200/70">
+                <span class="text-lg">♨️</span>
+                <div>
+                  <p class="font-bold">銀山溫泉 & 大正ろまん館 (17:20 場次)</p>
+                  <p class="text-xs text-slate-600">仙台古民家 → 國道48號 → 國道13號 → 大正ろまん館（單程自駕約 1 小時 40 分至 2 小時 10 分）。欣賞傍晚華燈初上的大正浪漫雪景。</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5 bg-slate-50 p-3 rounded-xl border border-slate-200/70">
+                <span class="text-lg">🛒</span>
+                <div>
+                  <p class="font-bold">Costco / 仙台市區採買</p>
+                  <p class="text-xs text-slate-600">採購食材與零食回古民家享用。</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 h-fit">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Destination GPS (Taisho Roman-kan)
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">大正ろまん館 (銀山溫泉接駁站) Phone</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">0237-53-6727</p>
+                <p class="mono text-xs text-slate-500">+81 237-53-6727 (Sheet: 81237536727)</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('0237536727', 'Car Navi Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+81237536727" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <a href="https://maps.app.goo.gl/FaYoifuCk5QXU3Sa6" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+              Open 大正ろまん館 in Google Maps
+            </a>
+            <a href="https://www.google.com/maps/dir/?api=1&origin=%E3%82%A2%E3%82%BC%E3%83%9F%E3%83%81%E3%82%BF%E3%83%99%E3%83%8D%E3%83%AB&destination=%E5%A4%A7%E6%AD%A3%E3%82%8D%E3%81%BE%E3%82%93%E9%A4%A8&travelmode=driving&waypoints=%E5%A4%A9%E7%AB%A5%E5%B8%82%7C%E5%B0%BE%E8%8A%B1%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 text-xs font-bold transition">
+              🧭 Driving Route: 古民家 → 大正ろまん館
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 6: Dec 29 -->
+    <article id="day-6" data-tags="roadtrip actions" class="day-card bg-white rounded-2xl shadow-sm border-2 border-indigo-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-indigo-900 to-slate-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-indigo-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 6 • ROAD TRIP</span>
+          <div>
+            <h2 class="text-lg font-bold">2026年12月29日 (星期二) — 1️⃣ 先去宮城藏王狐狸村 → 2️⃣ 再去藏王樹冰纜車</h2>
+            <p class="text-xs text-indigo-200">🏨 住宿：繼續入住 仙台 airBnB（備註：2026-07-25 已確認銀山溫泉旅館無空房）</p>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold">
+          ⚠️ Action: Rope - to book
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Details -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="bg-indigo-50 border border-indigo-200 p-3 rounded-xl text-xs text-indigo-950 font-semibold">
+            🗺️ <strong>當日順序：</strong>上午先前往<strong>① 宮城藏王狐狸村</strong>，之後駕車前往<strong>② 藏王纜車山麓站</strong>乘纜車賞樹冰（注意：藏王纜車山麓往山頂常規最遲 16:00 上行，請預留充足行車與排隊時間）。
+          </div>
+
+          <!-- Spot 1: Fox Village (FIRST) -->
+          <div class="bg-slate-50 border-l-4 border-amber-500 border border-slate-200 rounded-xl p-4 space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-base font-extrabold text-slate-900">1️⃣ 第一站：宮城藏王狐狸村 (Zao Fox Village)</h3>
+              <span class="px-2.5 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">✅ Not require booking</span>
+            </div>
+            <p class="text-xs text-slate-700">
+              • <strong>冬季營業時間（10月15日～3月15日）：</strong>09:00 – 16:00（逢星期三休園；12/29 為星期二正常開放）<br>
+              • 注意：每位小朋友須至少有 1 位成人陪同入園。
+            </p>
+            <div class="pt-1 text-xs">
+              <a href="https://zao-fox-village.com/descriptions/calendar" target="_blank" rel="noopener" class="text-indigo-600 font-bold hover:underline">🦊 狐狸村營業日曆</a>
+            </div>
+          </div>
+
+          <!-- Spot 2: Zao Ropeway (SECOND) -->
+          <div class="bg-slate-50 border-l-4 border-indigo-600 border border-slate-200 rounded-xl p-4 space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-base font-extrabold text-slate-900">2️⃣ 第二站：藏王樹冰 繩車 (Zao Ropeway)</h3>
+              <span class="px-2.5 py-0.5 rounded bg-amber-100 text-amber-800 text-xs font-bold">⚠️ Rope - to book</span>
+            </div>
+            <p class="text-xs text-slate-700">
+              • <strong>藏王纜車山麓線：</strong>08:15 – 16:45（全年無休）<br>
+              • <strong>藏王纜車山頂線：</strong>08:30 – 16:30（全年無休，山麓往山頂常規最遲 16:00 上行）<br>
+              • 乘兩段纜車（山麓站 → 樹冰高原站轉乘 → 地藏山頂站）俯瞰壯觀「藏王樹冰（雪怪）」。
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1 text-xs">
+              <a href="https://www.zaoropeway.co.jp/winter/guide.php" target="_blank" rel="noopener" class="text-indigo-600 font-bold hover:underline">🚡 纜車運行時間</a>
+              <span>•</span>
+              <a href="https://zaoropeway.co.jp/winter/juhyo/" target="_blank" rel="noopener" class="text-indigo-600 font-bold hover:underline">❄️ 樹冰情報</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 h-fit">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Day 6 GPS Phones & Google Maps (依行程順序)
+          </span>
+
+          <!-- Stop 1: Fox Village -->
+          <div class="bg-white p-3.5 rounded-lg border border-slate-200 space-y-2.5">
+            <p class="text-xs font-extrabold text-amber-700">1️⃣ 藏王狐狸村 (Zao Fox Village)</p>
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">0224-24-8812</p>
+                <p class="mono text-xs text-slate-500">+81224248812</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('0224248812', 'Fox Village Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+81224248812" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+            <a href="https://maps.app.goo.gl/vpCXLjxsrakbquZa7" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+              Open 藏王狐狸村 in Google Maps
+            </a>
+          </div>
+
+          <!-- Stop 2: Zao Ropeway -->
+          <div class="bg-white p-3.5 rounded-lg border border-slate-200 space-y-2.5">
+            <p class="text-xs font-extrabold text-indigo-700">2️⃣ 藏王纜車山麓站 (Zao Ropeway Sanroku)</p>
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">023-694-9518</p>
+                <p class="mono text-xs text-slate-500">+81236949518</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('0236949518', 'Zao Ropeway Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+81236949518" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+            <a href="https://maps.app.goo.gl/eX462bwJEohEruL7A" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+              Open 藏王纜車山麓 in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 7: Dec 30 -->
+    <article id="day-7" data-tags="roadtrip accommodation" class="day-card bg-white rounded-2xl shadow-sm border-2 border-indigo-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-indigo-900 to-slate-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-indigo-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 7 • ROAD TRIP</span>
+          <div>
+            <h2 class="text-lg font-bold">2026年12月30日 (星期三) — 返回那須別墅・休息 & 煮野食 / 私房菜之夜</h2>
+            <p class="text-xs text-indigo-200">車程估算：仙台古民家經 E4 東北道南下返回那須（約 2 小時 20 分至 3 小時 30 分）</p>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-semibold">
+          ✅ Paid 22/11 • ID Photo Completed
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Details -->
+        <div class="lg:col-span-7 space-y-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Accommodation (Dec 30 – Jan 1 • 2 Nights)</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">那須 b&b (Lilla NASU / 那須度假別墅)</h3>
+            <p class="text-xs text-emerald-700 font-semibold mt-1">
+              ✅ 確認狀態：Payment settled on 22/11 ｜ Photo uploaded & confirmed (「ありがとうございます。送信されました。」)
+            </p>
+          </div>
+
+          <div class="border-l-2 border-indigo-200 pl-4 space-y-3">
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+              <p class="text-xs font-bold text-indigo-600">10:00 — 告別仙台古民家，駕車經 E4 南下返回栃木縣那須</p>
+              <p class="text-sm text-slate-800">途中於休息站午餐，預計下午抵達那須高原。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+              <p class="text-xs font-bold text-emerald-700">下午至晚上 — 入住那須 B&B・休息 😴 & 煮野食聚餐</p>
+              <p class="text-sm text-slate-800">山林獨棟別墅放鬆休整，老友圍坐共進晚餐（煮野食 / 大廚 Nife 私房菜盛宴）。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 h-fit">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Destination GPS (Nasu B&B)
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">Address 地址</p>
+            <p class="text-xs font-bold text-slate-900 mt-0.5">325-0303, Tochigi, Nasu, Nasu District, Takakuotsu, 23 Takakuotsu, Japan</p>
+            <button onclick="copyText('325-0303, Tochigi, Nasu, Nasu District, Takakuotsu, 23 Takakuotsu, Japan', 'Nasu B&B Address Copied')" class="mt-1.5 text-xs font-bold text-indigo-600 hover:underline">
+              📋 Copy Address
+            </button>
+          </div>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">Host Phone</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">050-1794-8517</p>
+                <p class="mono text-xs text-slate-500">+81 50-1794-8517</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('05017948517', 'Host Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+815017948517" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.app.goo.gl/wJ8u6DdtmSWno46x8" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+            Open Nasu B&B in Google Maps
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 8: Dec 31 -->
+    <article id="day-8" data-tags="roadtrip" class="day-card bg-white rounded-2xl shadow-sm border-2 border-rose-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-rose-900 via-slate-900 to-indigo-950 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-rose-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 8 • NEW YEAR'S EVE</span>
+          <div>
+            <h2 class="text-lg font-bold">2026年12月31日 (星期四 • 除夕) — Buggy Park 四驅車 & 那須乃木神社除夕倒數</h2>
+            <p class="text-xs text-rose-200">🏨 住宿：繼續入住 那須 b&b</p>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/40 text-rose-200 text-xs font-semibold">
+          🎆 跨年倒數迎 2027
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Details -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="border-l-2 border-rose-300 pl-4 space-y-4">
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+              <p class="text-xs font-bold text-amber-700">日間活動 (約 13:30 – 15:45) — Buggy Park 四驅車越野體驗</p>
+              <p class="text-sm text-slate-800 mt-0.5">泥地四驅車馳騁（MUD MAX Buggy Park / 那須越野車世界），大人小孩盡情同樂（出發前先確認年末營業時段）。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
+              <p class="text-xs font-bold text-indigo-700">傍晚 — 返回那須 B&B 晚餐、休息保暖</p>
+              <p class="text-sm text-slate-800 mt-0.5">深夜神社溫度接近零度，請備妥發熱貼、防風厚外套、毛帽與手套。</p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-rose-600"></span>
+              <p class="text-xs font-bold text-rose-600">22:30 出發 / 23:30 – 午夜 — 那須乃木神社除夕倒數及食野 (初詣 & 屋台夜市)</p>
+              <p class="text-sm text-slate-800 mt-0.5">
+                車程約 30–45 分鐘（預留 20–30 分鐘泊車及步行）。參拜祈求新年平安順遂，逛傳統日式屋台攤位（熱甘酒、日式炒麵、章魚燒等小吃），與老朋友一同倒數迎接 2027 新年！
+                <a href="https://www.nasu-nogijinja.jp/" target="_blank" rel="noopener" class="text-indigo-600 font-bold underline ml-1">神社官網</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 h-fit">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Day 8 Activity & Shrine GPS
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">🏎️ Buggy Park / Activity Phone</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">0287-36-1194</p>
+                <p class="mono text-xs text-slate-500">+81 287-36-1194 (Sheet: 81287361194)</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('0287361194', 'Car Navi Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+81287361194" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://www.google.com/maps/dir/?api=1&origin=Lilla+NASU&destination=%E9%82%A3%E9%A0%88%E4%B9%83%E6%9C%A8%E7%A5%9E%E7%A4%BE&travelmode=driving" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold shadow-sm transition">
+            ⛩️ Driving Route: 別墅 → 那須乃木神社
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 9: Jan 1, 2027 -->
+    <article id="day-9" data-tags="roadtrip accommodation" class="day-card bg-white rounded-2xl shadow-sm border-2 border-amber-300 overflow-hidden">
+      <div class="bg-gradient-to-r from-amber-600 via-orange-600 to-rose-700 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-white text-amber-800 text-xs font-extrabold tracking-wider uppercase">DAY 9 • JAN 1, 2027</span>
+          <div>
+            <h2 class="text-lg font-bold">2027年1月1日 (星期五 • 元旦) — Happy New Year 2027！今日分道揚鑣</h2>
+            <p class="text-xs text-amber-100">分組出發：Team A 前往湯澤滑雪 🏂 ｜ Team B 前往河口湖富士山 🗻</p>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-white/20 text-white text-xs font-bold">
+          🎍 元旦快樂
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Split Teams -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Team A -->
+            <div class="bg-sky-50 border border-sky-200 rounded-xl p-4">
+              <span class="px-2.5 py-0.5 rounded bg-sky-600 text-white text-xs font-extrabold">GROUP A</span>
+              <h3 class="text-lg font-extrabold text-slate-900 mt-2">湯澤 (Yuzawa) 🏂</h3>
+              <p class="text-xs text-slate-600 mt-1">雪場滑雪 / 溫泉行程</p>
+            </div>
+
+            <!-- Team B -->
+            <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-4">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-indigo-600 text-white text-xs font-extrabold">GROUP B</span>
+                <span class="text-[11px] font-bold text-emerald-700">✅ 23/12 cfm</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 mt-2">河口湖 (Kawaguchiko) 🗻</h3>
+              <p class="text-xs font-bold text-indigo-900 mt-1">Kawaguchiko Country Cottage Ban</p>
+              <button onclick="copyText('650378579', 'Booking ID 650378579 Copied')" class="mt-2 px-2.5 py-1 rounded bg-white border border-indigo-200 text-xs font-semibold text-slate-800">
+                Booking ID: <strong class="mono">650378579</strong>
+              </button>
+            </div>
+          </div>
+
+          <!-- Return Highway SA -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs space-y-1">
+            <h4 class="font-extrabold text-amber-900 uppercase">🛣️ 南下返程高速公路休息站 (Road Trip SA)</h4>
+            <p class="text-slate-700">• <strong>上河内 SA（上り / Inbound）</strong></p>
+            <p class="text-slate-700">• <strong>羽生 PA（上行 / Inbound）</strong></p>
+          </div>
+        </div>
+
+        <!-- Right GPS Box for Team B -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 h-fit">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 Group B GPS (Kawaguchiko Cottage)
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">Kawaguchiko Country Cottage Ban Phone</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">0555-76-8090</p>
+                <p class="mono text-xs text-slate-500">+81 555-76-8090 (Sheet: 81555768090)</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('0555768090', 'Car Navi Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+81555768090" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.app.goo.gl/5NG1bPaNc4VeV7oH6?g_st=ic" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+            Open Kawaguchiko Cottage in Maps
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 10 & 11: Jan 2-3 -->
+    <article id="day-10" data-tags="" class="day-card bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="bg-slate-800 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-slate-600 text-white text-xs font-extrabold tracking-wider uppercase">DAY 10 & 11</span>
+          <div>
+            <h2 class="text-lg font-bold">2027年1月2日 (星期六) & 1月3日 (星期日) — 分組自由活動</h2>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-slate-700 text-slate-200 text-xs font-semibold">
+          🏂 湯澤 / 🗻 河口湖
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 text-sm text-slate-600">
+        繼續各自地區精彩行程（Team A：湯澤滑雪度假 🏂 ｜ Team B：河口湖富士山之旅 🗻）。
+      </div>
+    </article>
+
+    <!-- DAY 12: Jan 4 -->
+    <article id="day-12" data-tags="accommodation actions" class="day-card bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="bg-slate-800 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-indigo-500 text-white text-xs font-extrabold tracking-wider uppercase">DAY 12</span>
+          <div>
+            <h2 class="text-lg font-bold">2027年1月4日 (星期一) — 羽田機場最後一晚會合</h2>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold">
+          💳 Payment settle on 31/12
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Details -->
+        <div class="lg:col-span-7 space-y-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Accommodation 住宿</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">Hotel Villa Fontaine Grand Haneda Airport</h3>
+            <p class="text-sm text-slate-600 mt-1">羽田機場泉天空之湯維拉噴泉大酒店（直連羽田機場第 3 航廈）</p>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button onclick="copyText('1719171117', 'Booking ID Copied')" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition">
+              <span>Booking ID: <strong class="mono">1719171117</strong></span>
+              <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            </button>
+            <a href="https://www.hvf.jp/eng/hanedaairport-grand/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold">
+              🌐 Hotel Website
+            </a>
+          </div>
+        </div>
+
+        <!-- Right GPS Box -->
+        <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 block">
+            📍 GPS & Contact Info
+          </span>
+
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <p class="text-[11px] font-semibold text-slate-500">Hotel Phone (Car Navi / 國內號碼)</p>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <div>
+                <p class="mono text-base font-bold text-slate-900">050-3111-4845</p>
+                <p class="mono text-xs text-slate-500">+81 50-3111-4845</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="copyText('05031114845', 'Car Navi Phone Copied')" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                  Copy Navi
+                </button>
+                <a href="tel:+815031114845" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.app.goo.gl/EQkvhnVRHV4gsMup8" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+            Open Haneda Hotel in Google Maps
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- DEPARTURE: Jan 5 -->
+    <article id="day-13" data-tags="" class="day-card bg-gradient-to-r from-slate-900 to-indigo-950 text-white rounded-2xl shadow-sm p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <span class="text-3xl">✈️</span>
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-300">2027年1月5日 (星期二)</span>
+          <h2 class="text-xl font-extrabold mt-0.5">羽田機場返程 → 香港 (-> HK)</h2>
+          <p class="text-xs text-slate-300 mt-1">滿載冬日雪景與回憶，平安返抵香港！</p>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="max-w-6xl mx-auto px-4 sm:px-6 py-8 text-center text-xs text-slate-500 border-t border-slate-200 mt-8">
+    <p>日本關東・東北老友冬日自駕旅行手冊 (Dec 25, 2026 – Jan 5, 2027) • 冬季山區路面易有積雪與暗冰，請注意行車安全。</p>
+  </footer>
+
+  <script>
+    // Copy to clipboard + Toast
+    let toastTimer;
+    function copyText(text, label) {
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('toast');
+        document.getElementById('toast-title').textContent = label || 'Copied!';
+        document.getElementById('toast-sub').textContent = text;
+        toast.classList.remove('translate-y-24', 'opacity-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('translate-y-24', 'opacity-0');
+        }, 2600);
+      });
+    }
+
+    // Filter & Search functionality
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const searchInput = document.getElementById('search-input');
+    const cards = document.querySelectorAll('.day-card');
+    let currentFilter = 'all';
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      cards.forEach(card => {
+        const tags = (card.getAttribute('data-tags') || '').split(' ');
+        const text = card.textContent.toLowerCase();
+        const matchesTag = currentFilter === 'all' || tags.includes(currentFilter);
+        const matchesQuery = !q || text.includes(q);
+        card.style.display = (matchesTag && matchesQuery) ? '' : 'none';
+      });
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-slate-900', 'text-white');
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        btn.classList.remove('bg-slate-100', 'text-slate-700');
+        btn.classList.add('bg-slate-900', 'text-white');
+        currentFilter = btn.getAttribute('data-filter');
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+  </script>
+</body>
+</html>
